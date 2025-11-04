@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f8f9fa"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#3F51B5"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- Header Image -->
+        <ImageView
+            android:id="@+id/imgHeader"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/circle_bg_light"
+            android:contentDescription="Add Product Icon"
+            android:padding="12dp"
+            android:src="@drawable/ic_add_product" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_marginBottom="20dp"
+            android:text="Add / Edit Product"
+            android:textColor="#1B2C4A"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- Product Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#FFFFFF"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <!-- Image Preview -->
+                <ImageView
+                    android:id="@+id/ivImagePreview"
+                    android:layout_width="134dp"
+                    android:layout_height="131dp"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/image_border"
+                    android:contentDescription="Product Preview"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/placeholder_image" />
+
+                <!-- Pick Image -->
+                <Button
+                    android:id="@+id/btnPickImage"
+                    android:layout_width="299dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:backgroundTint="#2196F3"
+                    android:text="Pick Image"
+                    android:textColor="#FFFFFF" />
+
+                <!-- Image URL -->
+                <EditText
+                    android:id="@+id/etProductImageUrl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/edittext_bg"
+                    android:hint="Or paste image URL"
+                    android:inputType="textUri"
+                    android:padding="10dp" />
+
+                <!-- Product Fields -->
+                <EditText
+                    android:id="@+id/etProductName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/edittext_bg"
+                    android:hint="Product name"
+                    android:padding="10dp" />
+
+                <EditText
+                    android:id="@+id/etProductColor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/edittext_bg"
+                    android:hint="Color(s) (comma separated)"
+                    android:padding="10dp" />
+
+                <EditText
+                    android:id="@+id/etProductSize"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/edittext_bg"
+                    android:hint="Size(s) (comma separated)"
+                    android:padding="10dp" />
+
+                <EditText
+                    android:id="@+id/etProductPrice"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/edittext_bg"
+                    android:hint="Price (e.g. 199.99)"
+                    android:inputType="numberDecimal"
+                    android:padding="10dp" />
+
+                <EditText
+                    android:id="@+id/etProductCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/edittext_bg"
+                    android:hint="Category"
+                    android:padding="10dp" />
+
+                <!-- Availability Spinner -->
+                <Spinner
+                    android:id="@+id/spinnerAvailability"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    android:background="@drawable/spinner_bg" />
+
+                <!-- Save Button -->
+                <Button
+                    android:id="@+id/btnSaveProduct"
+                    android:layout_width="305dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="#4CAF50"
+                    android:text="Save Product"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9FAFB"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Blue Header -->
+        <TextView
+            android:id="@+id/tvHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#020C47"
+            android:text="FKJ Consultants"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp"
+            android:letterSpacing="0.05" />
+
+        <!-- Header Image -->
+        <ImageView
+            android:id="@+id/imgHeader"
+            android:layout_width="276dp"
+            android:layout_height="214dp"
+            android:layout_marginBottom="24dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="Services Header Image"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_services" />
+
+        <!-- Toggle Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnShowPrinting"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:backgroundTint="#2196F3"
+                android:elevation="4dp"
+                android:padding="10dp"
+                android:text="Printing"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnShowEmbroidery"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="#2196F3"
+                android:elevation="4dp"
+                android:padding="10dp"
+                android:text="Embroidery"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Printing Section -->
+        <LinearLayout
+            android:id="@+id/sectionPrinting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:visibility="gone"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp"
+            android:layout_marginTop="8dp"
+            android:clipToOutline="true">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_printing"
+                android:contentDescription="Printing Sample"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/rounded_image_bg" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Printing Services: High-quality screen and digital printing for t-shirts, banners, and promotional items. Choose vibrant colors and upload your design."
+                android:textAlignment="center"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#333333"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnQuotePrinting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Request Printing Quote"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:backgroundTint="#388E3C"
+                android:elevation="4dp"
+                android:padding="10dp" />
+        </LinearLayout>
+
+        <!-- Embroidery Section -->
+        <LinearLayout
+            android:id="@+id/sectionEmbroidery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:visibility="gone"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp"
+            android:layout_marginTop="8dp"
+            android:clipToOutline="true">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_embroidery"
+                android:contentDescription="Embroidery Sample"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/rounded_image_bg" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Embroidery Services: Durable and elegant stitching for uniforms, caps, and bags. Select thread colors and upload your logo for premium branding."
+                android:textAlignment="center"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#333333"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnQuoteEmbroidery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Request Embroidery Quote"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:backgroundTint="#388E3C"
+                android:elevation="4dp"
+                android:padding="10dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
